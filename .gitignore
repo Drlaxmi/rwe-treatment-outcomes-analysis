@@ -1,0 +1,12 @@
+# Python virtual environment
+venv/
+
+# Raw datasets (large, re-downloadable - see data/README.md for sources)
+data/synthea_1k/
+data/synpuf_sample1/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
